@@ -1,0 +1,9 @@
+# Core libraries for the script in src/generation/single_gen.py
+transformer-lens>=2.0.0
+# Torch CPU by default; user can install CUDA variant as needed
+# If you need CUDA, install the appropriate torch build from PyTorch instructions
+# e.g., pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch
+pandas
+matplotlib
+einops 
